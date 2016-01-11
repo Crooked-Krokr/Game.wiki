@@ -25,3 +25,4 @@ Player
 # Engines
 
 - Recommendations article: http://blog.ssokolow.com/archives/2014/08/27/recommendations-for-an-interactive-fiction-engine/
+- http://gamedev.stackexchange.com/questions/35276/web-based-interactive-fiction-engine
